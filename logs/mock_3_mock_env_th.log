@@ -1,0 +1,548 @@
+[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s[edge_env_th_01] MQTT connect → localhost:1883 OK
+
+  [env_temp]   22.94 ℃      [env_humid]  55.50 %   
+  [env_temp]   22.15 ℃      [env_humid]  63.65 %   
+  [env_temp]   21.87 ℃      [env_humid]  63.47 %   
+  [env_temp]   21.92 ℃      [env_humid]  63.01 %   
+  [env_temp]   21.76 ℃      [env_humid]  62.53 %   
+  [env_temp]   21.99 ℃      [env_humid]  61.34 %   
+  [env_temp]   21.97 ℃      [env_humid]  60.90 %   
+  [env_temp]   22.00 ℃      [env_humid]  60.93 %   
+  [env_temp]   22.08 ℃      [env_humid]  60.47 %   
+  [env_temp]   22.10 ℃      [env_humid]  59.49 %   
+  [env_temp]   22.14 ℃      [env_humid]  59.63 %   
+  [env_temp]   22.17 ℃      [env_humid]  59.25 %   
+  [env_temp]   22.14 ℃      [env_humid]  59.30 %   
+  [env_temp]   22.04 ℃      [env_humid]  59.11 %   
+  [env_temp]   22.18 ℃      [env_humid]  58.06 %   
+  [env_temp]   22.47 ℃      [env_humid]  58.31 %   
+  [env_temp]   22.30 ℃      [env_humid]  59.07 %   
+  [env_temp]   22.34 ℃      [env_humid]  58.54 %   
+  [env_temp]   22.39 ℃      [env_humid]  58.46 %   
+  [env_temp]   22.59 ℃      [env_humid]  58.15 %   
+  [env_temp]   22.75 ℃      [env_humid]  58.08 %   
+  [env_temp]   22.84 ℃      [env_humid]  58.06 %   
+  [env_temp]   22.86 ℃      [env_humid]  57.75 %   
+  [env_temp]   22.61 ℃      [env_humid]  57.84 %   
+  [env_temp]   22.41 ℃      [env_humid]  57.78 %   
+  [env_temp]   22.43 ℃      [env_humid]  57.36 %   
+  [env_temp]   22.57 ℃      [env_humid]  57.27 %   
+  [env_temp]   22.64 ℃      [env_humid]  57.60 %   
+  [env_temp]   22.53 ℃      [env_humid]  57.36 %   
+  [env_temp]   22.81 ℃      [env_humid]  57.79 %   
+  [env_temp]   22.81 ℃      [env_humid]  57.53 %   
+  [env_temp]   22.88 ℃      [env_humid]  57.11 %   
+  [env_temp]   22.71 ℃      [env_humid]  57.35 %   
+  [env_temp]   22.47 ℃      [env_humid]  57.17 %   
+  [env_temp]   22.16 ℃      [env_humid]  56.73 %   
+  [env_temp]   22.14 ℃      [env_humid]  56.60 %   
+  [env_temp]   22.23 ℃      [env_humid]  56.62 %   
+  [env_temp]   22.21 ℃      [env_humid]  56.07 %   
+  [env_temp]   22.24 ℃      [env_humid]  57.31 %   
+  [env_temp]   22.11 ℃      [env_humid]  57.50 %   
+  [env_temp]   22.35 ℃      [env_humid]  56.97 %   
+  [env_temp]   22.70 ℃      [env_humid]  57.18 %   
+  [env_temp]   22.76 ℃      [env_humid]  57.65 %   
+  [env_temp]   22.58 ℃      [env_humid]  57.19 %   
+  [env_temp]   22.67 ℃      [env_humid]  56.65 %   
+  [env_temp]   22.95 ℃      [env_humid]  56.52 %   
+  [env_temp]   23.00 ℃      [env_humid]  56.15 %   
+  [env_temp]   22.80 ℃      [env_humid]  56.62 %   
+  [env_temp]   21.78 ℃      [env_humid]  61.86 %   
+  [env_temp]   21.52 ℃      [env_humid]  62.09 %   
+  [env_temp]   21.53 ℃      [env_humid]  62.15 %   
+  [env_temp]   21.52 ℃      [env_humid]  61.51 %   
+  [env_temp]   21.52 ℃      [env_humid]  61.49 %   
+  [env_temp]   21.53 ℃      [env_humid]  61.19 %   
+  [env_temp]   21.72 ℃      [env_humid]  61.02 %   
+  [env_temp]   21.99 ℃      [env_humid]  60.41 %   
+  [env_temp]   22.13 ℃      [env_humid]  59.91 %   
+  [env_temp]   22.16 ℃      [env_humid]  59.45 %   
+  [env_temp]   21.99 ℃      [env_humid]  59.12 %   
+  [env_temp]   21.91 ℃      [env_humid]  58.83 %   
+  [env_temp]   21.87 ℃      [env_humid]  58.83 %   
+  [env_temp]   21.94 ℃      [env_humid]  58.35 %   
+  [env_temp]   22.23 ℃      [env_humid]  58.37 %   
+  [env_temp]   22.23 ℃      [env_humid]  57.77 %   
+  [env_temp]   22.43 ℃      [env_humid]  57.39 %   
+  [env_temp]   22.42 ℃      [env_humid]  57.18 %   
+  [env_temp]   22.33 ℃      [env_humid]  56.90 %   
+  [env_temp]   22.66 ℃      [env_humid]  57.39 %   
+  [env_temp]   22.65 ℃      [env_humid]  57.82 %   
+  [env_temp]   22.61 ℃      [env_humid]  58.22 %   
+  [env_temp]   22.63 ℃      [env_humid]  58.57 %   
+  [env_temp]   23.07 ℃      [env_humid]  53.71 %   
+  [env_temp]   22.99 ℃      [env_humid]  54.20 %   
+  [env_temp]   22.85 ℃      [env_humid]  53.59 %   
+  [env_temp]   23.04 ℃      [env_humid]  53.83 %   
+  [env_temp]   23.61 ℃      [env_humid]  58.65 %   
+  [env_temp]   23.40 ℃      [env_humid]  58.01 %   
+  [env_temp]   23.28 ℃      [env_humid]  58.43 %   
+  [env_temp]   22.91 ℃      [env_humid]  54.85 %   
+  [env_temp]   22.96 ℃      [env_humid]  54.15 %   
+  [env_temp]   22.96 ℃      [env_humid]  54.04 %   
+  [env_temp]   22.93 ℃      [env_humid]  53.95 %   
+  [env_temp]   23.30 ℃      [env_humid]  53.86 %   
+  [env_temp]   23.12 ℃      [env_humid]  54.79 %   
+  [env_temp]   22.96 ℃      [env_humid]  55.07 %   
+  [env_temp]   22.90 ℃      [env_humid]  54.75 %   
+  [env_temp]   23.96 ℃      [env_humid]  51.05 %   
+  [env_temp]   23.98 ℃      [env_humid]  50.53 %   
+  [env_temp]   23.49 ℃      [env_humid]  50.42 %   
+  [env_temp]   23.46 ℃      [env_humid]  50.45 %   
+  [env_temp]   23.44 ℃      [env_humid]  51.07 %   
+  [env_temp]   23.48 ℃      [env_humid]  51.56 %   
+  [env_temp]   23.38 ℃      [env_humid]  51.44 %   
+  [env_temp]   23.36 ℃      [env_humid]  51.40 %   
+  [env_temp]   23.41 ℃      [env_humid]  52.01 %   
+  [env_temp]   23.53 ℃      [env_humid]  52.20 %   
+  [env_temp]   23.47 ℃      [env_humid]  52.71 %   
+  [env_temp]   23.42 ℃      [env_humid]  52.73 %   
+  [env_temp]   23.36 ℃      [env_humid]  52.56 %   
+  [env_temp]   23.52 ℃      [env_humid]  52.38 %   
+  [env_temp]   23.33 ℃      [env_humid]  53.37 %   
+  [env_temp]   23.29 ℃      [env_humid]  54.19 %   
+  [env_temp]   23.42 ℃      [env_humid]  53.48 %   
+  [env_temp]   23.44 ℃      [env_humid]  53.77 %   
+  [env_temp]   23.58 ℃      [env_humid]  53.42 %   
+  [env_temp]   23.59 ℃      [env_humid]  53.18 %   
+  [env_temp]   23.91 ℃      [env_humid]  53.01 %   
+  [env_temp]   23.93 ℃      [env_humid]  52.90 %   
+  [env_temp]   23.80 ℃      [env_humid]  52.76 %   
+  [env_temp]   23.53 ℃      [env_humid]  52.64 %   
+  [env_temp]   23.70 ℃      [env_humid]  52.74 %   
+  [env_temp]   23.81 ℃      [env_humid]  52.86 %   
+  [env_temp]   23.71 ℃      [env_humid]  52.58 %   
+  [env_temp]   23.67 ℃      [env_humid]  52.63 %   
+  [env_temp]   23.62 ℃      [env_humid]  52.59 %   
+  [env_temp]   23.67 ℃      [env_humid]  52.98 %   
+  [env_temp]   23.49 ℃      [env_humid]  52.28 %   
+  [env_temp]   23.57 ℃      [env_humid]  52.67 %   
+  [env_temp]   23.62 ℃      [env_humid]  53.11 %   
+  [env_temp]   23.53 ℃      [env_humid]  54.02 %   
+  [env_temp]   23.70 ℃      [env_humid]  54.55 %   
+  [env_temp]   23.66 ℃      [env_humid]  54.13 %   
+  [env_temp]   23.46 ℃      [env_humid]  54.21 %   
+  [env_temp]   23.50 ℃      [env_humid]  54.68 %   
+  [env_temp]   23.32 ℃      [env_humid]  55.18 %   
+  [env_temp]   23.29 ℃      [env_humid]  55.38 %   
+  [env_temp]   23.25 ℃      [env_humid]  55.60 %   
+  [env_temp]   23.10 ℃      [env_humid]  55.60 %   
+  [env_temp]   23.08 ℃      [env_humid]  55.71 %   
+  [env_temp]   23.25 ℃      [env_humid]  55.52 %   
+  [env_temp]   23.26 ℃      [env_humid]  55.76 %   
+  [env_temp]   22.96 ℃      [env_humid]  55.55 %   
+  [env_temp]   22.79 ℃      [env_humid]  55.38 %   
+  [env_temp]   22.63 ℃      [env_humid]  55.59 %   
+  [env_temp]   22.57 ℃      [env_humid]  55.65 %   
+  [env_temp]   22.30 ℃      [env_humid]  55.70 %   
+  [env_temp]   22.23 ℃      [env_humid]  55.89 %   
+  [env_temp]   22.14 ℃      [env_humid]  55.81 %   
+  [env_temp]   22.19 ℃      [env_humid]  55.18 %   
+  [env_temp]   22.01 ℃      [env_humid]  55.02 %   
+  [env_temp]   22.11 ℃      [env_humid]  54.80 %   
+  [env_temp]   22.10 ℃      [env_humid]  54.61 %   
+  [env_temp]   22.05 ℃      [env_humid]  54.29 %   
+  [env_temp]   22.41 ℃      [env_humid]  54.48 %   
+  [env_temp]   22.30 ℃      [env_humid]  54.50 %   
+  [env_temp]   22.39 ℃      [env_humid]  53.25 %   
+  [env_temp]   22.55 ℃      [env_humid]  53.36 %   
+  [env_temp]   22.52 ℃      [env_humid]  53.52 %   
+  [env_temp]   22.35 ℃      [env_humid]  54.13 %   
+  [env_temp]   22.21 ℃      [env_humid]  53.75 %   
+  [env_temp]   22.41 ℃      [env_humid]  53.77 %   
+  [env_temp]   22.67 ℃      [env_humid]  53.36 %   
+[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+  [env_temp]   23.14 ℃      [env_humid]  52.25 %   
+  [env_temp]   23.10 ℃      [env_humid]  52.39 %   
+  [env_temp]   23.07 ℃      [env_humid]  51.85 %   
+  [env_temp]   23.25 ℃      [env_humid]  52.21 %   
+  [env_temp]   23.29 ℃      [env_humid]  52.71 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s
+
+  [env_temp]   21.50 ℃      [env_humid]  57.20 %   
+  [env_temp]   21.45 ℃      [env_humid]  57.06 %   
+  [env_temp]   21.60 ℃      [env_humid]  57.21 %   
+  [env_temp]   21.26 ℃      [env_humid]  57.59 %   
+  [env_temp]   22.24 ℃      [env_humid]  62.69 %   
+  [env_temp]   22.11 ℃      [env_humid]  62.43 %   
+  [env_temp]   22.18 ℃      [env_humid]  62.04 %   
+  [env_temp]   22.29 ℃      [env_humid]  62.19 %   
+  [env_temp]   22.17 ℃      [env_humid]  62.06 %   
+  [env_temp]   21.94 ℃      [env_humid]  61.70 %   
+  [env_temp]   22.16 ℃      [env_humid]  61.71 %   
+  [env_temp]   21.95 ℃      [env_humid]  61.12 %   
+  [env_temp]   22.11 ℃      [env_humid]  61.01 %   
+  [env_temp]   22.18 ℃      [env_humid]  61.53 %   
+  [env_temp]   22.22 ℃      [env_humid]  61.53 %   
+  [env_temp]   22.15 ℃      [env_humid]  60.82 %   
+  [env_temp]   22.05 ℃      [env_humid]  60.47 %   
+  [env_temp]   20.64 ℃      [env_humid]  63.38 %   
+  [env_temp]   20.79 ℃      [env_humid]  63.25 %   
+  [env_temp]   21.09 ℃      [env_humid]  62.51 %   
+  [env_temp]   21.03 ℃      [env_humid]  61.30 %   
+  [env_temp]   20.97 ℃      [env_humid]  61.14 %   
+  [env_temp]   20.92 ℃      [env_humid]  61.84 %   
+  [env_temp]   21.06 ℃      [env_humid]  61.00 %   
+  [env_temp]   21.23 ℃      [env_humid]  61.14 %   
+  [env_temp]   21.14 ℃      [env_humid]  61.75 %   
+  [env_temp]   21.06 ℃      [env_humid]  61.98 %   
+  [env_temp]   21.09 ℃      [env_humid]  61.51 %   
+  [env_temp]   20.99 ℃      [env_humid]  61.71 %   
+  [env_temp]   20.94 ℃      [env_humid]  61.93 %   
+  [env_temp]   20.68 ℃      [env_humid]  61.28 %   
+  [env_temp]   20.55 ℃      [env_humid]  60.76 %   
+  [env_temp]   20.71 ℃      [env_humid]  61.22 %   
+  [env_temp]   20.51 ℃      [env_humid]  60.59 %   
+  [env_temp]   20.43 ℃      [env_humid]  60.76 %   
+  [env_temp]   20.49 ℃      [env_humid]  60.23 %   
+  [env_temp]   20.39 ℃      [env_humid]  59.86 %   
+  [env_temp]   20.46 ℃      [env_humid]  59.56 %   
+  [env_temp]   20.21 ℃      [env_humid]  57.43 %   
+  [env_temp]   20.35 ℃      [env_humid]  52.65 %   
+  [env_temp]   20.37 ℃      [env_humid]  52.28 %   
+  [env_temp]   20.53 ℃      [env_humid]  52.29 %   
+  [env_temp]   20.49 ℃      [env_humid]  52.19 %   
+  [env_temp]   20.59 ℃      [env_humid]  52.52 %   
+  [env_temp]   20.54 ℃      [env_humid]  52.52 %   
+  [env_temp]   20.41 ℃      [env_humid]  52.67 %   
+  [env_temp]   20.33 ℃      [env_humid]  52.79 %   
+  [env_temp]   20.35 ℃      [env_humid]  53.01 %   
+  [env_temp]   20.71 ℃      [env_humid]  53.52 %   
+  [env_temp]   20.79 ℃      [env_humid]  53.17 %   
+  [env_temp]   20.70 ℃      [env_humid]  59.69 %   
+  [env_temp]   20.76 ℃      [env_humid]  59.71 %   
+  [env_temp]   20.80 ℃      [env_humid]  59.16 %   
+  [env_temp]   20.98 ℃      [env_humid]  58.07 %   
+  [env_temp]   21.04 ℃      [env_humid]  57.66 %   
+  [env_temp]   21.20 ℃      [env_humid]  58.03 %   
+  [env_temp]   20.83 ℃      [env_humid]  57.71 %   
+  [env_temp]   20.75 ℃      [env_humid]  57.95 %   
+  [env_temp]   20.66 ℃      [env_humid]  57.40 %   
+  [env_temp]   20.44 ℃      [env_humid]  57.15 %   
+  [env_temp]   20.56 ℃      [env_humid]  56.92 %   
+  [env_temp]   20.76 ℃      [env_humid]  56.77 %   
+  [env_temp]   20.85 ℃      [env_humid]  56.89 %   
+  [env_temp]   20.87 ℃      [env_humid]  56.93 %   
+  [env_temp]   20.90 ℃      [env_humid]  57.61 %   
+  [env_temp]   21.04 ℃      [env_humid]  57.30 %   
+  [env_temp]   21.05 ℃      [env_humid]  57.30 %   
+  [env_temp]   20.82 ℃      [env_humid]  57.69 %   
+  [env_temp]   20.74 ℃      [env_humid]  57.63 %   
+  [env_temp]   20.91 ℃      [env_humid]  57.97 %   
+  [env_temp]   20.68 ℃      [env_humid]  56.89 %   
+  [env_temp]   20.60 ℃      [env_humid]  56.73 %   
+  [env_temp]   20.50 ℃      [env_humid]  56.48 %   
+  [env_temp]   20.71 ℃      [env_humid]  56.28 %   
+  [env_temp]   20.64 ℃      [env_humid]  56.70 %   
+  [env_temp]   20.71 ℃      [env_humid]  56.78 %   
+  [env_temp]   20.67 ℃      [env_humid]  57.08 %   
+  [env_temp]   20.77 ℃      [env_humid]  56.56 %   
+  [env_temp]   20.86 ℃      [env_humid]  56.39 %   
+  [env_temp]   20.87 ℃      [env_humid]  56.52 %   
+  [env_temp]   21.89 ℃      [env_humid]  60.19 %   
+  [env_temp]   21.85 ℃      [env_humid]  59.34 %   
+  [env_temp]   21.58 ℃      [env_humid]  59.48 %   
+  [env_temp]   21.60 ℃      [env_humid]  59.34 %   
+  [env_temp]   21.79 ℃      [env_humid]  59.03 %   
+  [env_temp]   21.81 ℃      [env_humid]  58.65 %   
+  [env_temp]   21.79 ℃      [env_humid]  58.30 %   
+  [env_temp]   21.81 ℃      [env_humid]  58.35 %   
+  [env_temp]   21.89 ℃      [env_humid]  58.38 %   
+  [env_temp]   22.00 ℃      [env_humid]  58.56 %   
+  [env_temp]   21.78 ℃      [env_humid]  59.33 %   
+  [env_temp]   21.63 ℃      [env_humid]  59.17 %   
+  [env_temp]   21.57 ℃      [env_humid]  59.53 %   
+  [env_temp]   21.72 ℃      [env_humid]  59.59 %   
+  [env_temp]   21.68 ℃      [env_humid]  59.24 %   
+  [env_temp]   21.40 ℃      [env_humid]  59.08 %   
+  [env_temp]   21.54 ℃      [env_humid]  58.40 %   
+  [env_temp]   21.54 ℃      [env_humid]  58.44 %   
+  [env_temp]   21.90 ℃      [env_humid]  58.89 %   
+  [env_temp]   22.19 ℃      [env_humid]  60.39 %   
+  [env_temp]   22.25 ℃      [env_humid]  59.66 %   
+  [env_temp]   22.11 ℃      [env_humid]  59.36 %   
+  [env_temp]   21.88 ℃      [env_humid]  60.27 %   
+  [env_temp]   22.04 ℃      [env_humid]  59.52 %   
+  [env_temp]   21.93 ℃      [env_humid]  59.21 %   
+  [env_temp]   22.22 ℃      [env_humid]  58.42 %   
+  [env_temp]   22.32 ℃      [env_humid]  57.83 %   
+  [env_temp]   22.30 ℃      [env_humid]  57.45 %   
+  [env_temp]   22.19 ℃      [env_humid]  57.34 %   
+  [env_temp]   22.07 ℃      [env_humid]  57.21 %   
+  [env_temp]   21.97 ℃      [env_humid]  56.88 %   
+  [env_temp]   22.09 ℃      [env_humid]  56.04 %   
+  [env_temp]   22.02 ℃      [env_humid]  55.68 %   
+  [env_temp]   22.06 ℃      [env_humid]  56.71 %   
+  [env_temp]   22.22 ℃      [env_humid]  56.42 %   
+  [env_temp]   22.19 ℃      [env_humid]  56.31 %   
+  [env_temp]   22.12 ℃      [env_humid]  56.06 %   
+  [env_temp]   22.14 ℃      [env_humid]  55.76 %   
+  [env_temp]   23.51 ℃      [env_humid]  63.40 %   
+  [env_temp]   23.39 ℃      [env_humid]  62.70 %   
+  [env_temp]   23.21 ℃      [env_humid]  61.86 %   
+  [env_temp]   23.46 ℃      [env_humid]  61.77 %   
+  [env_temp]   23.42 ℃      [env_humid]  61.78 %   
+  [env_temp]   23.47 ℃      [env_humid]  61.03 %   
+  [env_temp]   23.61 ℃      [env_humid]  61.06 %   
+  [env_temp]   23.49 ℃      [env_humid]  60.88 %   
+  [env_temp]   23.72 ℃      [env_humid]  61.68 %   
+  [env_temp]   23.83 ℃      [env_humid]  60.96 %   
+  [env_temp]   23.73 ℃      [env_humid]  60.75 %   
+  [env_temp]   23.69 ℃      [env_humid]  60.30 %   
+  [env_temp]   23.74 ℃      [env_humid]  60.32 %   
+  [env_temp]   24.17 ℃      [env_humid]  57.53 %   
+  [env_temp]   24.38 ℃      [env_humid]  56.33 %   
+  [env_temp]   24.64 ℃      [env_humid]  56.28 %   
+  [env_temp]   24.82 ℃      [env_humid]  56.56 %   
+  [env_temp]   24.56 ℃      [env_humid]  55.86 %   
+  [env_temp]   24.25 ℃      [env_humid]  55.77 %   
+  [env_temp]   24.31 ℃      [env_humid]  55.94 %   
+  [env_temp]   24.46 ℃      [env_humid]  56.45 %   
+  [env_temp]   23.93 ℃      [env_humid]  63.72 %   
+  [env_temp]   23.96 ℃      [env_humid]  63.72 %   
+  [env_temp]   23.52 ℃      [env_humid]  63.00 %   
+  [env_temp]   23.17 ℃      [env_humid]  63.11 %   
+  [env_temp]   23.21 ℃      [env_humid]  62.55 %   
+  [env_temp]   23.20 ℃      [env_humid]  62.39 %   
+  [env_temp]   23.37 ℃      [env_humid]  62.25 %   
+  [env_temp]   23.55 ℃      [env_humid]  62.53 %   
+  [env_temp]   23.68 ℃      [env_humid]  62.14 %   
+  [env_temp]   23.75 ℃      [env_humid]  62.07 %   
+  [env_temp]   23.72 ℃      [env_humid]  62.51 %   
+  [env_temp]   23.74 ℃      [env_humid]  62.23 %   
+  [env_temp]   23.77 ℃      [env_humid]  61.64 %   
+  [env_temp]   24.02 ℃      [env_humid]  61.38 %   
+  [env_temp]   23.79 ℃      [env_humid]  61.19 %   
+  [env_temp]   23.65 ℃      [env_humid]  60.93 %   
+  [env_temp]   23.58 ℃      [env_humid]  60.55 %   
+  [env_temp]   23.69 ℃      [env_humid]  60.24 %   
+  [env_temp]   24.00 ℃      [env_humid]  59.32 %   
+  [env_temp]   23.78 ℃      [env_humid]  59.46 %   
+  [env_temp]   23.92 ℃      [env_humid]  59.72 %   
+  [env_temp]   24.04 ℃      [env_humid]  60.44 %   
+  [env_temp]   23.81 ℃      [env_humid]  59.76 %   
+  [env_temp]   23.85 ℃      [env_humid]  60.10 %   
+  [env_temp]   23.76 ℃      [env_humid]  59.72 %   
+  [env_temp]   23.66 ℃      [env_humid]  58.99 %   
+  [env_temp]   23.58 ℃      [env_humid]  58.78 %   
+  [env_temp]   23.75 ℃      [env_humid]  58.89 %   
+  [env_temp]   23.86 ℃      [env_humid]  58.62 %   
+  [env_temp]   24.07 ℃      [env_humid]  58.57 %   
+  [env_temp]   23.91 ℃      [env_humid]  58.28 %   
+  [env_temp]   23.80 ℃      [env_humid]  57.47 %   
+  [env_temp]   23.59 ℃      [env_humid]  57.70 %   
+  [env_temp]   23.55 ℃      [env_humid]  56.96 %   
+  [env_temp]   23.66 ℃      [env_humid]  56.64 %   
+  [env_temp]   23.42 ℃      [env_humid]  56.50 %   
+  [env_temp]   23.54 ℃      [env_humid]  56.41 %   
+  [env_temp]   23.47 ℃      [env_humid]  56.02 %   
+  [env_temp]   23.48 ℃      [env_humid]  56.05 %   
+  [env_temp]   23.47 ℃      [env_humid]  55.73 %   
+  [env_temp]   23.13 ℃      [env_humid]  55.76 %   
+  [env_temp]   22.89 ℃      [env_humid]  55.79 %   
+  [env_temp]   23.11 ℃      [env_humid]  56.37 %   
+  [env_temp]   23.22 ℃      [env_humid]  56.13 %   
+  [env_temp]   23.30 ℃      [env_humid]  56.68 %   
+  [env_temp]   23.17 ℃      [env_humid]  56.89 %   
+  [env_temp]   23.27 ℃      [env_humid]  57.00 %   
+  [env_temp]   23.39 ℃      [env_humid]  57.53 %   
+  [env_temp]   23.17 ℃      [env_humid]  57.90 %   
+  [env_temp]   23.08 ℃      [env_humid]  57.35 %   
+  [env_temp]   22.96 ℃      [env_humid]  57.18 %   
+  [env_temp]   22.88 ℃      [env_humid]  57.38 %   
+  [env_temp]   22.75 ℃      [env_humid]  56.39 %   
+  [env_temp]   22.65 ℃      [env_humid]  57.03 %   
+  [env_temp]   22.73 ℃      [env_humid]  56.60 %   
+  [env_temp]   22.52 ℃      [env_humid]  55.74 %   
+  [env_temp]   22.50 ℃      [env_humid]  55.66 %   
+  [env_temp]   22.33 ℃      [env_humid]  56.27 %   
+  [env_temp]   22.16 ℃      [env_humid]  56.37 %   
+  [env_temp]   22.40 ℃      [env_humid]  55.52 %   
+  [env_temp]   22.43 ℃      [env_humid]  55.42 %   
+  [env_temp]   22.36 ℃      [env_humid]  55.05 %   
+  [env_temp]   22.66 ℃      [env_humid]  55.49 %   
+  [env_temp]   22.68 ℃      [env_humid]  55.20 %   
+  [env_temp]   22.81 ℃      [env_humid]  55.34 %   
+  [env_temp]   22.71 ℃      [env_humid]  55.51 %   
+  [env_temp]   22.73 ℃      [env_humid]  54.64 %   
+  [env_temp]   22.67 ℃      [env_humid]  54.85 %   
+  [env_temp]   22.69 ℃      [env_humid]  54.97 %   
+  [env_temp]   22.47 ℃      [env_humid]  51.39 %   
+  [env_temp]   22.60 ℃      [env_humid]  51.94 %   
+  [env_temp]   21.54 ℃      [env_humid]  55.09 %   
+  [env_temp]   21.49 ℃      [env_humid]  55.03 %   
+  [env_temp]   21.31 ℃      [env_humid]  54.73 %   
+  [env_temp]   20.06 ℃      [env_humid]  60.65 %   
+  [env_temp]   20.26 ℃      [env_humid]  60.32 %   
+  [env_temp]   20.40 ℃      [env_humid]  60.00 %   
+  [env_temp]   20.68 ℃      [env_humid]  59.11 %   
+  [env_temp]   21.04 ℃      [env_humid]  58.50 %   
+  [env_temp]   20.63 ℃      [env_humid]  56.39 %   
+[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s[edge_env_th_01] MQTT connect → localhost:1883 OK
+
+  [env_temp]   22.41 ℃      [env_humid]  59.13 %   
+  [env_temp]   22.20 ℃      [env_humid]  58.39 %   
+  [env_temp]   22.17 ℃      [env_humid]  57.84 %   
+  [env_temp]   22.04 ℃      [env_humid]  57.88 %   
+  [env_temp]   22.05 ℃      [env_humid]  57.28 %   
+  [env_temp]   22.21 ℃      [env_humid]  56.40 %   
+  [env_temp]   22.34 ℃      [env_humid]  56.31 %   
+  [env_temp]   22.57 ℃      [env_humid]  56.54 %   
+  [env_temp]   22.60 ℃      [env_humid]  56.14 %   
+  [env_temp]   22.21 ℃      [env_humid]  56.30 %   
+  [env_temp]   21.87 ℃      [env_humid]  56.54 %   
+  [env_temp]   21.84 ℃      [env_humid]  56.17 %   
+  [env_temp]   21.77 ℃      [env_humid]  56.54 %   
+  [env_temp]   21.61 ℃      [env_humid]  56.67 %   
+  [env_temp]   21.54 ℃      [env_humid]  55.80 %   
+  [env_temp]   21.47 ℃      [env_humid]  55.62 %   
+  [env_temp]   21.54 ℃      [env_humid]  54.50 %   
+  [env_temp]   21.72 ℃      [env_humid]  54.41 %   
+  [env_temp]   21.77 ℃      [env_humid]  54.93 %   
+  [env_temp]   21.74 ℃      [env_humid]  54.96 %   
+  [env_temp]   21.76 ℃      [env_humid]  55.04 %   
+  [env_temp]   21.72 ℃      [env_humid]  55.13 %   
+  [env_temp]   21.83 ℃      [env_humid]  55.00 %   
+  [env_temp]   21.97 ℃      [env_humid]  55.02 %   
+  [env_temp]   22.23 ℃      [env_humid]  55.12 %   
+  [env_temp]   22.18 ℃      [env_humid]  54.85 %   
+  [env_temp]   22.23 ℃      [env_humid]  54.81 %   
+  [env_temp]   22.12 ℃      [env_humid]  54.53 %   
+  [env_temp]   22.20 ℃      [env_humid]  54.18 %   
+  [env_temp]   22.34 ℃      [env_humid]  54.19 %   
+  [env_temp]   22.26 ℃      [env_humid]  53.57 %   
+  [env_temp]   22.36 ℃      [env_humid]  53.85 %   
+[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s[edge_env_th_01] MQTT connect → localhost:1883 OK
+
+  [env_temp]   20.98 ℃      [env_humid]  55.05 %   
+  [env_temp]   21.11 ℃      [env_humid]  54.91 %   
+  [env_temp]   20.01 ℃      [env_humid]  62.19 %   
+  [env_temp]   19.82 ℃      [env_humid]  61.77 %   
+  [env_temp]   19.91 ℃      [env_humid]  61.30 %   
+  [env_temp]   20.06 ℃      [env_humid]  60.97 %   
+  [env_temp]   20.36 ℃      [env_humid]  60.81 %   
+  [env_temp]   20.45 ℃      [env_humid]  61.02 %   
+  [env_temp]   20.70 ℃      [env_humid]  60.71 %   
+  [env_temp]   20.77 ℃      [env_humid]  60.68 %   
+  [env_temp]   20.60 ℃      [env_humid]  60.89 %   
+  [env_temp]   20.48 ℃      [env_humid]  67.27 %   
+  [env_temp]   20.39 ℃      [env_humid]  66.56 %   
+  [env_temp]   20.29 ℃      [env_humid]  66.38 %   
+  [env_temp]   20.35 ℃      [env_humid]  65.76 %   
+  [env_temp]   20.30 ℃      [env_humid]  64.97 %   
+  [env_temp]   20.32 ℃      [env_humid]  65.44 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s
+
+  [env_temp]   21.84 ℃      [env_humid]  53.84 %   
+  [env_temp]   22.04 ℃      [env_humid]  53.93 %   
+  [env_temp]   22.82 ℃      [env_humid]  49.79 %   
+  [env_temp]   23.27 ℃      [env_humid]  46.08 %   
+  [env_temp]   23.15 ℃      [env_humid]  46.65 %   
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s[edge_env_th_01] MQTT connect → localhost:1883 OK
+
+  [env_temp]   22.49 ℃      [env_humid]  54.62 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.30 ℃      [env_humid]  46.07 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.54 ℃      [env_humid]  54.43 %   
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+  [env_temp]   23.17 ℃      [env_humid]  46.60 %   
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...[edge_env_th_01] MQTT connect → localhost:1883 OK
+
+  [env_temp]   22.63 ℃      [env_humid]  55.04 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.26 ℃      [env_humid]  46.77 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.48 ℃      [env_humid]  55.43 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.59 ℃      [env_humid]  47.25 %   
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+  [env_temp]   22.78 ℃      [env_humid]  55.19 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+  [env_temp]   23.41 ℃      [env_humid]  47.42 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.96 ℃      [env_humid]  55.19 %   
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+  [env_temp]   23.41 ℃      [env_humid]  47.98 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+  [env_temp]   22.70 ℃      [env_humid]  55.18 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.36 ℃      [env_humid]  47.87 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+  [env_temp]   22.73 ℃      [env_humid]  55.32 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.20 ℃      [env_humid]  48.24 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.97 ℃      [env_humid]  55.27 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.20 ℃      [env_humid]  47.62 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+  [env_temp]   22.93 ℃      [env_humid]  55.39 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.11 ℃      [env_humid]  47.96 %   
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+  [env_temp]   22.72 ℃      [env_humid]  55.33 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+  [env_temp]   23.38 ℃      [env_humid]  48.48 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.55 ℃      [env_humid]  54.87 %   
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+  [env_temp]   23.20 ℃      [env_humid]  48.88 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.56 ℃      [env_humid]  54.43 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+  [env_temp]   23.14 ℃      [env_humid]  49.14 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.45 ℃      [env_humid]  54.56 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   23.28 ℃      [env_humid]  48.89 %   
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[edge_env_th_01] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [env_temp]   22.48 ℃      [env_humid]  54.58 %   
+[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s[edge_env_th_01] MQTT connect → localhost:1883 OK
+
+  [env_temp]   21.75 ℃      [env_humid]  53.46 %   
+  [env_temp]   21.68 ℃      [env_humid]  53.69 %   
+  [env_temp]   21.69 ℃      [env_humid]  54.28 %   
+  [env_temp]   21.43 ℃      [env_humid]  54.09 %   
+
+[env_th] Stopped.
+[edge_env_th_01] MQTT connect → localhost:1883 OK
+[env_th] Started → temp=iot/sensor/env_temp_01, humid=iot/sensor/env_humid_01, interval=2.0s
+  [env_temp]   23.15 ℃      [env_humid]  56.98 %   
+  [env_temp]   23.27 ℃      [env_humid]  56.75 %   
+  [env_temp]   23.42 ℃      [env_humid]  56.70 %   
+  [env_temp]   23.32 ℃      [env_humid]  57.25 %   
+  [env_temp]   23.23 ℃      [env_humid]  56.77 %   
+  [env_temp]   23.28 ℃      [env_humid]  56.76 %   
+
+[env_th] Stopped.

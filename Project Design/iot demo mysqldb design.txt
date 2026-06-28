@@ -30,3 +30,6 @@ Database name: iot_demo_db
   • message (VARCHAR(255), 报警文本描述)
   • is_resolved (TINYINT(1), DEFAULT 0, 解决状态: 0-未解决/1-已解决)
   • created_at (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP, 报警时间)
+
+
+  

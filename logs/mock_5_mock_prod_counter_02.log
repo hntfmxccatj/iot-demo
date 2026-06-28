@@ -1,0 +1,332 @@
+[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+  [prod_cnt_02] count=    1 pcs
+[prod_cnt_02] ⚡ Burst mode! +24 pcs at 25 pcs/min
+  [prod_cnt_02] count=    2 pcs BURST
+  [prod_cnt_02] count=    3 pcs BURST
+  [prod_cnt_02] count=    4 pcs BURST
+  [prod_cnt_02] count=    5 pcs BURST
+  [prod_cnt_02] count=    6 pcs BURST
+  [prod_cnt_02] count=    7 pcs BURST
+  [prod_cnt_02] count=    8 pcs BURST
+  [prod_cnt_02] count=    9 pcs BURST
+  [prod_cnt_02] count=   10 pcs BURST
+  [prod_cnt_02] count=   11 pcs BURST
+  [prod_cnt_02] count=   12 pcs BURST
+  [prod_cnt_02] count=   13 pcs BURST
+  [prod_cnt_02] count=   14 pcs BURST
+  [prod_cnt_02] count=   15 pcs BURST
+  [prod_cnt_02] count=   16 pcs BURST
+  [prod_cnt_02] count=   17 pcs BURST
+  [prod_cnt_02] count=   18 pcs BURST
+  [prod_cnt_02] count=   19 pcs BURST
+  [prod_cnt_02] count=   20 pcs BURST
+  [prod_cnt_02] count=   21 pcs BURST
+  [prod_cnt_02] count=   22 pcs BURST
+  [prod_cnt_02] count=   23 pcs BURST
+  [prod_cnt_02] count=   24 pcs BURST
+  [prod_cnt_02] count=   25 pcs BURST
+[prod_cnt_02] Burst mode ended.
+  [prod_cnt_02] count=   26 pcs
+  [prod_cnt_02] count=   27 pcs
+  [prod_cnt_02] count=   28 pcs
+  [prod_cnt_02] count=   29 pcs
+  [prod_cnt_02] count=   30 pcs
+  [prod_cnt_02] count=   31 pcs
+  [prod_cnt_02] count=   32 pcs
+  [prod_cnt_02] count=   33 pcs
+  [prod_cnt_02] count=   34 pcs
+  [prod_cnt_02] count=   35 pcs
+  [prod_cnt_02] count=   36 pcs
+  [prod_cnt_02] count=   37 pcs
+  [prod_cnt_02] count=   38 pcs
+  [prod_cnt_02] count=   39 pcs
+  [prod_cnt_02] count=   40 pcs
+  [prod_cnt_02] count=   41 pcs
+  [prod_cnt_02] count=   42 pcs
+[prod_cnt_02] ⚡ Burst mode! +16 pcs at 25 pcs/min
+  [prod_cnt_02] count=   43 pcs BURST
+  [prod_cnt_02] count=   44 pcs BURST
+  [prod_cnt_02] count=   45 pcs BURST
+  [prod_cnt_02] count=   46 pcs BURST
+  [prod_cnt_02] count=   47 pcs BURST
+  [prod_cnt_02] count=   48 pcs BURST
+  [prod_cnt_02] count=   49 pcs BURST
+  [prod_cnt_02] count=   50 pcs BURST
+  [prod_cnt_02] count=   51 pcs BURST
+  [prod_cnt_02] count=   52 pcs BURST
+  [prod_cnt_02] count=   53 pcs BURST
+[prod_cnt_02] ⛔ Line stopped for ~33.7s ...
+[prod_cnt_02] Line resumed. count=53
+  [prod_cnt_02] count=   54 pcs BURST
+  [prod_cnt_02] count=   55 pcs BURST
+  [prod_cnt_02] count=   56 pcs BURST
+  [prod_cnt_02] count=   57 pcs BURST
+  [prod_cnt_02] count=   58 pcs BURST
+[prod_cnt_02] Burst mode ended.
+  [prod_cnt_02] count=   59 pcs
+  [prod_cnt_02] count=   60 pcs
+  [prod_cnt_02] count=   61 pcs
+  [prod_cnt_02] count=   62 pcs
+  [prod_cnt_02] count=   63 pcs
+[prod_cnt_02] ⚡ Burst mode! +24 pcs at 25 pcs/min
+  [prod_cnt_02] count=   64 pcs BURST
+  [prod_cnt_02] count=   65 pcs BURST
+  [prod_cnt_02] count=   66 pcs BURST
+  [prod_cnt_02] count=   67 pcs BURST
+  [prod_cnt_02] count=   68 pcs BURST
+  [prod_cnt_02] count=   69 pcs BURST
+  [prod_cnt_02] count=   70 pcs BURST
+  [prod_cnt_02] count=   71 pcs BURST
+  [prod_cnt_02] count=   72 pcs BURST
+[prod_cnt_02] ⛔ Line stopped for ~17.3s ...
+[prod_cnt_02] Line resumed. count=72
+  [prod_cnt_02] count=   73 pcs BURST
+  [prod_cnt_02] count=   74 pcs BURST
+  [prod_cnt_02] count=   75 pcs BURST
+[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK  [prod_cnt_02] count=    1 pcs
+
+[prod_cnt_02] ⚡ Burst mode! +27 pcs at 25 pcs/min
+  [prod_cnt_02] count=    2 pcs BURST
+  [prod_cnt_02] count=    3 pcs BURST
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min
+
+  [prod_cnt_02] count=    1 pcs
+[prod_cnt_02] ⚡ Burst mode! +16 pcs at 25 pcs/min
+  [prod_cnt_02] count=    2 pcs BURST
+  [prod_cnt_02] count=    3 pcs BURST
+  [prod_cnt_02] count=    4 pcs BURST
+  [prod_cnt_02] count=    5 pcs BURST
+  [prod_cnt_02] count=    6 pcs BURST
+  [prod_cnt_02] count=    7 pcs BURST
+  [prod_cnt_02] count=    8 pcs BURST
+  [prod_cnt_02] count=    9 pcs BURST
+  [prod_cnt_02] count=   10 pcs BURST
+  [prod_cnt_02] count=   11 pcs BURST
+  [prod_cnt_02] count=   12 pcs BURST
+  [prod_cnt_02] count=   13 pcs BURST
+  [prod_cnt_02] count=   14 pcs BURST
+  [prod_cnt_02] count=   15 pcs BURST
+[prod_cnt_02] ⛔ Line stopped for ~33.6s ...
+[prod_cnt_02] Line resumed. count=15
+  [prod_cnt_02] count=   16 pcs BURST
+  [prod_cnt_02] count=   17 pcs BURST
+[prod_cnt_02] Burst mode ended.
+  [prod_cnt_02] count=   18 pcs
+[prod_cnt_02] ⛔ Line stopped for ~18.5s ...
+[prod_cnt_02] Line resumed. count=18
+  [prod_cnt_02] count=   19 pcs
+  [prod_cnt_02] count=   20 pcs
+  [prod_cnt_02] count=   21 pcs
+[prod_cnt_02] ⚡ Burst mode! +17 pcs at 25 pcs/min
+  [prod_cnt_02] count=   22 pcs BURST
+  [prod_cnt_02] count=   23 pcs BURST
+  [prod_cnt_02] count=   24 pcs BURST
+  [prod_cnt_02] count=   25 pcs BURST
+[prod_cnt_02] ⛔ Line stopped for ~18.8s ...
+[prod_cnt_02] Line resumed. count=25
+  [prod_cnt_02] count=   26 pcs BURST
+  [prod_cnt_02] count=   27 pcs BURST
+  [prod_cnt_02] count=   28 pcs BURST
+  [prod_cnt_02] count=   29 pcs BURST
+  [prod_cnt_02] count=   30 pcs BURST
+  [prod_cnt_02] count=   31 pcs BURST
+  [prod_cnt_02] count=   32 pcs BURST
+  [prod_cnt_02] count=   33 pcs BURST
+  [prod_cnt_02] count=   34 pcs BURST
+  [prod_cnt_02] count=   35 pcs BURST
+  [prod_cnt_02] count=   36 pcs BURST
+  [prod_cnt_02] count=   37 pcs BURST
+[prod_cnt_02] ⛔ Line stopped for ~36.7s ...
+[prod_cnt_02] Line resumed. count=37
+  [prod_cnt_02] count=   38 pcs BURST
+[prod_cnt_02] Burst mode ended.
+  [prod_cnt_02] count=   39 pcs
+  [prod_cnt_02] count=   40 pcs
+[prod_cnt_02] ⚡ Burst mode! +18 pcs at 25 pcs/min
+  [prod_cnt_02] count=   41 pcs BURST
+  [prod_cnt_02] count=   42 pcs BURST
+  [prod_cnt_02] count=   43 pcs BURST
+  [prod_cnt_02] count=   44 pcs BURST
+  [prod_cnt_02] count=   45 pcs BURST
+  [prod_cnt_02] count=   46 pcs BURST
+  [prod_cnt_02] count=   47 pcs BURST
+  [prod_cnt_02] count=   48 pcs BURST
+  [prod_cnt_02] count=   49 pcs BURST
+  [prod_cnt_02] count=   50 pcs BURST
+[prod_cnt_02] ⛔ Line stopped for ~25.2s ...
+[prod_cnt_02] Line resumed. count=50
+  [prod_cnt_02] count=   51 pcs BURST
+  [prod_cnt_02] count=   52 pcs BURST
+  [prod_cnt_02] count=   53 pcs BURST
+  [prod_cnt_02] count=   54 pcs BURST
+  [prod_cnt_02] count=   55 pcs BURST
+  [prod_cnt_02] count=   56 pcs BURST
+  [prod_cnt_02] count=   57 pcs BURST
+  [prod_cnt_02] count=   58 pcs BURST
+[prod_cnt_02] Burst mode ended.
+  [prod_cnt_02] count=   59 pcs
+  [prod_cnt_02] count=   60 pcs
+[prod_cnt_02] ⚡ Burst mode! +30 pcs at 25 pcs/min
+  [prod_cnt_02] count=   61 pcs BURST
+  [prod_cnt_02] count=   62 pcs BURST
+  [prod_cnt_02] count=   63 pcs BURST
+  [prod_cnt_02] count=   64 pcs BURST
+  [prod_cnt_02] count=   65 pcs BURST
+  [prod_cnt_02] count=   66 pcs BURST
+  [prod_cnt_02] count=   67 pcs BURST
+  [prod_cnt_02] count=   68 pcs BURST
+  [prod_cnt_02] count=   69 pcs BURST
+  [prod_cnt_02] count=   70 pcs BURST
+  [prod_cnt_02] count=   71 pcs BURST
+  [prod_cnt_02] count=   72 pcs BURST
+  [prod_cnt_02] count=   73 pcs BURST
+  [prod_cnt_02] count=   74 pcs BURST
+  [prod_cnt_02] count=   75 pcs BURST
+  [prod_cnt_02] count=   76 pcs BURST
+  [prod_cnt_02] count=   77 pcs BURST
+  [prod_cnt_02] count=   78 pcs BURST
+  [prod_cnt_02] count=   79 pcs BURST
+  [prod_cnt_02] count=   80 pcs BURST
+  [prod_cnt_02] count=   81 pcs BURST
+  [prod_cnt_02] count=   82 pcs BURST
+  [prod_cnt_02] count=   83 pcs BURST
+  [prod_cnt_02] count=   84 pcs BURST
+  [prod_cnt_02] count=   85 pcs BURST
+  [prod_cnt_02] count=   86 pcs BURST
+  [prod_cnt_02] count=   87 pcs BURST
+  [prod_cnt_02] count=   88 pcs BURST
+  [prod_cnt_02] count=   89 pcs BURST
+  [prod_cnt_02] count=   90 pcs BURST
+[prod_cnt_02] Burst mode ended.
+  [prod_cnt_02] count=   91 pcs
+  [prod_cnt_02] count=   92 pcs
+  [prod_cnt_02] count=   93 pcs
+[prod_cnt_02] ⚡ Burst mode! +15 pcs at 25 pcs/min
+  [prod_cnt_02] count=   94 pcs BURST
+  [prod_cnt_02] count=   95 pcs BURST
+  [prod_cnt_02] count=   96 pcs BURST
+  [prod_cnt_02] count=   97 pcs BURST
+  [prod_cnt_02] count=   98 pcs BURST
+  [prod_cnt_02] count=   99 pcs BURST
+[prod_cnt_02] ⛔ Line stopped for ~36.1s ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min
+
+  [prod_cnt_02] count=    1 pcs
+  [prod_cnt_02] count=    2 pcs
+  [prod_cnt_02] count=    3 pcs
+  [prod_cnt_02] count=    4 pcs
+  [prod_cnt_02] count=    5 pcs
+  [prod_cnt_02] count=    6 pcs
+  [prod_cnt_02] count=    7 pcs
+  [prod_cnt_02] count=    8 pcs
+  [prod_cnt_02] count=    9 pcs
+[prod_cnt_02] ⚡ Burst mode! +27 pcs at 25 pcs/min
+  [prod_cnt_02] count=   10 pcs BURST
+  [prod_cnt_02] count=   11 pcs BURST
+  [prod_cnt_02] count=   12 pcs BURST
+  [prod_cnt_02] count=   13 pcs BURST
+  [prod_cnt_02] count=   14 pcs BURST
+  [prod_cnt_02] count=   15 pcs BURST
+  [prod_cnt_02] count=   16 pcs BURST
+  [prod_cnt_02] count=   17 pcs BURST
+[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min
+[prod_cnt_02] ⚡ Burst mode! +21 pcs at 25 pcs/min
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK  [prod_cnt_02] count=    1 pcs BURST
+
+  [prod_cnt_02] count=    2 pcs BURST
+  [prod_cnt_02] count=    3 pcs BURST
+  [prod_cnt_02] count=    4 pcs BURST
+  [prod_cnt_02] count=    5 pcs BURST
+  [prod_cnt_02] count=    6 pcs BURST
+  [prod_cnt_02] count=    7 pcs BURST
+  [prod_cnt_02] count=    8 pcs BURST
+  [prod_cnt_02] count=    9 pcs BURST
+  [prod_cnt_02] count=   10 pcs BURST
+  [prod_cnt_02] count=   11 pcs BURST
+[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+  [prod_cnt_02] count=    1 pcs
+  [prod_cnt_02] count=    2 pcs
+[prod_cnt_02] ⛔ Line stopped for ~15.9s ...
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min
+  [prod_cnt_02] count=    1 pcs
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [prod_cnt_02] count=    2 pcs
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [prod_cnt_02] count=    3 pcs
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+  [prod_cnt_02] count=    4 pcs
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+[prod_cnt_02] Line resumed. count=2
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [prod_cnt_02] count=    5 pcs
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [prod_cnt_02] count=    3 pcs
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+  [prod_cnt_02] count=    6 pcs
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] Unexpected disconnect (rc=7), will auto-reconnect ...
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min[edge_prod_cnt_02] MQTT connect → localhost:1883 OK
+
+  [prod_cnt_02] count=    1 pcs
+  [prod_cnt_02] count=    2 pcs
+
+[prod_cnt_02] Stopped.
+[edge_prod_cnt_02] MQTT connect → localhost:1883 OK[prod_cnt_02] Started (event-driven) → topic=iot/sensor/prod_cnt_02, nominal=12 pcs/min
+
+  [prod_cnt_02] count=    1 pcs
+[prod_cnt_02] ⚡ Burst mode! +27 pcs at 25 pcs/min
+  [prod_cnt_02] count=    2 pcs BURST
+
+[prod_cnt_02] Stopped.

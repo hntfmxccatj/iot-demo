@@ -1,0 +1,16 @@
+{
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    ".venv",
+    "venv"
+  ],
+  "typeCheckingMode": "basic",
+  "reportAny": false,
+  "reportUnusedCallResult": false,
+  "reportUnknownVariableType": false,
+  "reportUnknownMemberType": false,
+  "reportUnknownArgumentType": false,
+  "reportPrivateImportUsage": false,
+  "reportImplicitStringConcatenation": false
+}

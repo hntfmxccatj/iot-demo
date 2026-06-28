@@ -8,7 +8,7 @@ import os
 import pymysql
 
 
-def parse_env(env_path: str) -> dict:
+def parse_env(env_path: str) -> dict[str, str]:
     """Parse key=value pairs from .env, ignoring comments and blanks."""
     config = {}
     with open(env_path, "r", encoding="utf-8") as f:
@@ -70,6 +70,23 @@ def main():
                 else:
                     print("  (empty)")
                 print()
+
+            # 4. Summary: row count per table
+            print(f"{'='*60}")
+            print(f"Database Summary: {db_name}")
+            print(f"{'='*60}")
+            print(f"{'Table':<25} {'Rows':>12}")
+            print("-" * 40)
+            total_rows = 0
+            for table in tables:
+                cur.execute(f"SELECT COUNT(*) AS cnt FROM `{table}`")
+                row = cur.fetchone()
+                cnt = row["cnt"] if row else 0
+                total_rows += cnt
+                print(f"{table:<25} {cnt:>12,}")
+            print("-" * 40)
+            print(f"{'TOTAL':<25} {total_rows:>12,}")
+            print()
 
     finally:
         conn.close()

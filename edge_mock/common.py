@@ -14,7 +14,7 @@ import paho.mqtt.client as mqtt
 # ---------------------------------------------------------------------------
 
 def _load_env_file(path: str) -> dict:
-    """从 .env 文件解析 key=value，忽略注释和空行。"""
+    """从 .env 文件解析 key=value，忽略注释、空行和行内注释。"""
     cfg: dict = {}
     try:
         with open(path, encoding="utf-8") as f:
@@ -24,7 +24,9 @@ def _load_env_file(path: str) -> dict:
                     continue
                 if "=" in line:
                     k, v = line.split("=", 1)
-                    cfg[k.strip()] = v.strip()
+                    # 去除行内注释（值后面的 # ...）
+                    v = v.split("#", 1)[0].strip()
+                    cfg[k.strip()] = v
     except FileNotFoundError:
         pass
     return cfg
@@ -78,6 +80,7 @@ def build_payload(sensor_id: str, metric_type: str, value: float, unit: str) -> 
     """
     构建标准 JSON 消息体。
     格式：{"sensor_id", "metric_type", "value", "unit", "ts"}
+    ts 使用 UTC 时间戳（秒），前端通过浏览器时区自动转换为本地时间。
     """
     return json.dumps({
         "sensor_id":   sensor_id,

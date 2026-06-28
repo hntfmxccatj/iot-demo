@@ -13,6 +13,7 @@ services:
       - ./deploy/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro          # 首次启动：建库建表
       - ./deploy/02_seed_assets.sql:/docker-entrypoint-initdb.d/02_seed_assets.sql:ro    # 首次启动：写入资产拓扑树
       - ./deploy/03_seed_sensors.sql:/docker-entrypoint-initdb.d/03_seed_sensors.sql:ro  # 首次启动：写入传感器数据
+      - ./deploy/04_seed_alarm_rules.sql:/docker-entrypoint-initdb.d/04_seed_alarm_rules.sql:ro  # 首次启动：写入报警规则
 
   # 2. 新增的 InfluxDB 服务
   iot-influxdb:
@@ -44,3 +45,24 @@ services:
       - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
       - ./mosquitto_workspace/data:/mosquitto/data
       - ./mosquitto_workspace/log:/mosquitto/log
+
+  # 4. FastAPI Backend
+  iot-backend:
+    build: ./backend
+    container_name: backend-server
+    restart: always
+    ports:
+      - "${BACKEND_PORT}:8000"
+    volumes:
+      - ./.env:/app/.env:ro   # 挂载 .env 供 config.py 读取
+    environment:
+      - DB_HOST=mysql-server
+      - MQTT_HOST=mosquitto-server
+      - INFLUXDB_HOST=influxdb-server
+    depends_on:
+      - iot-mysql
+      - iot-influxdb
+      - iot-mosquitto
+
+volumes:
+  mysql_data:

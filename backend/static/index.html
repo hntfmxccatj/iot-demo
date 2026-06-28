@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工业 IoT 实时监控大屏</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=2">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+</head>
+<body>
+
+    <!-- 顶部标题栏 -->
+    <header id="header">
+        <div class="header-left">
+            <span class="header-dot"></span>
+            <h1>工业 IoT 实时监控大屏</h1>
+        </div>
+        <div class="header-right">
+            <span id="conn-status" class="status-offline">● 离线</span>
+            <span id="header-time">--</span>
+        </div>
+    </header>
+
+    <!-- 主体：三栏布局 -->
+    <div id="dashboard">
+
+        <!-- 左侧面板：资产拓扑 + 传感器状态 -->
+        <aside id="left-panel">
+            <div class="panel-card" id="asset-tree-section">
+                <h2>资产拓扑</h2>
+                <div id="asset-tree"></div>
+            </div>
+            <div class="panel-card" id="sensor-list-section">
+                <h2>传感器状态</h2>
+                <div id="sensor-list"></div>
+            </div>
+        </aside>
+
+        <!-- 中间面板：概览卡片 + 图表 -->
+        <main id="center-panel">
+
+            <!-- 概览卡片 -->
+            <div id="overview-cards">
+                <div class="card overview-card" id="card-temp01">
+                    <span class="card-label">机器1 温度</span>
+                    <span class="card-value">--</span>
+                </div>
+                <div class="card overview-card" id="card-temp02">
+                    <span class="card-label">机器2 温度</span>
+                    <span class="card-value">--</span>
+                </div>
+                <div class="card overview-card" id="card-env-temp">
+                    <span class="card-label">Env Temp</span>
+                    <span class="card-value">--</span>
+                </div>
+                <div class="card overview-card" id="card-humid">
+                    <span class="card-label">Env Humid</span>
+                    <span class="card-value">--</span>
+                </div>
+                <div class="card overview-card" id="card-prod01">
+                    <span class="card-label">产线1 产量</span>
+                    <span class="card-value">--</span>
+                </div>
+                <div class="card overview-card" id="card-prod02">
+                    <span class="card-label">产线2 产量</span>
+                    <span class="card-value">--</span>
+                </div>
+                <div class="card overview-card" id="card-alarm">
+                    <span class="card-label">活跃告警</span>
+                    <span class="card-value" id="val-alarm-count">0</span>
+                </div>
+            </div>
+
+            <!-- 产量速率（最大，置顶） -->
+            <div class="chart-box chart-box-largest" id="chart-rate"></div>
+
+            <!-- 机器温度趋势图 -->
+            <div class="chart-box chart-box-large" id="chart-machine-temp"></div>
+
+            <!-- 环境温度 + 环境湿度 -->
+            <div class="chart-row-2col">
+                <div class="chart-box" id="chart-env-temp"></div>
+                <div class="chart-box" id="chart-humid"></div>
+            </div>
+
+        </main>
+
+        <!-- 右侧面板：告警列表 -->
+        <aside id="right-panel">
+            <div class="panel-card" id="alarm-section">
+                <h2>实时告警日志</h2>
+                <div id="alarm-list"></div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="/static/js/websocket.js?v=2"></script>
+    <script src="/static/js/charts.js?v=2"></script>
+    <script src="/static/js/app.js?v=2"></script>
+</body>
+</html>

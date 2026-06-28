@@ -1,0 +1,548 @@
+INFO:     Started server process [145409]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[mqtt] Connected to broker (rc=0)[main] Backend ready — http://0.0.0.0:8000
+
+============================================================
+INFO:     Application startup complete.
+[mqtt] Subscribed to iot/sensor/#
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48632 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46338 - "GET /api/health HTTP/1.1" 200 OK
+[db_handler] ALARM: machine_temp_01 = 50.06 → CRITICAL: Machine 01 Temp Sensor at Machine 01 reports 50.06C - overheat detected
+[db_handler] ALARM: machine_temp_01 = 52.21 → CRITICAL: Machine 01 Temp Sensor at Machine 01 reports 52.21C - overheat detected
+INFO:     127.0.0.1:46932 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     Started server process [147756]
+INFO:     Waiting for application startup.
+[mqtt] Unexpected disconnect (rc=7), will auto-reconnect ...
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[main] Backend ready — http://0.0.0.0:8000
+============================================================
+[mqtt] Connected to broker (rc=0)
+[mqtt] Subscribed to iot/sensor/#
+
+[main] Shutting down ...
+[mqtt] Disconnected
+[main] Goodbye.
+[mqtt] Connected to broker (rc=0)
+[mqtt] Subscribed to iot/sensor/#
+INFO:     127.0.0.1:60782 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60782 - "GET /static/css/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59782 - "GET /static/js/websocket.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60782 - "GET /static/js/charts.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59782 - "GET /static/js/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59782 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60782 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59782 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59782 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60782 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59782 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60782 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59782 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60782 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64210 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/255/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/257/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/250/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/248/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/249/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/243/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/244/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/245/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/246/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "PATCH /api/alarms/247/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60423 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     Started server process [151139]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[main] Backend ready — http://0.0.0.0:8000[mqtt] Connected to broker (rc=0)
+
+============================================================
+INFO:     Application startup complete.
+[mqtt] Subscribed to iot/sensor/#
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47916 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57715 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+INFO:     Shutting down
+[ws] Client disconnected (0 active)
+INFO:     connection closed
+INFO:     Waiting for application shutdown.
+
+[main] Shutting down ...
+[mqtt] Disconnected
+[main] Goodbye.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [151139]
+INFO:     Started server process [151570]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[main] Backend ready — http://0.0.0.0:8000[mqtt] Connected to broker (rc=0)
+
+============================================================
+[mqtt] Subscribed to iot/sensor/#INFO:     Application startup complete.
+
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48160 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64187 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+[db_handler] ALARM: machine_temp_01 = 50.23 → CRITICAL: Machine 01 Temp Sensor at Machine 01 reports 50.23C - overheat detected
+INFO:     Started server process [155100]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[main] Backend ready — http://0.0.0.0:8000[mqtt] Connected to broker (rc=0)
+
+[mqtt] Subscribed to iot/sensor/#============================================================
+INFO:     Application startup complete.
+
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45748 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52965 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+INFO:     Started server process [155536]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[main] Backend ready — http://0.0.0.0:8000[mqtt] Connected to broker (rc=0)
+
+============================================================
+INFO:     Application startup complete.
+[mqtt] Subscribed to iot/sensor/#
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44646 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64708 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+INFO:     Started server process [156095]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[main] Backend ready — http://0.0.0.0:8000[mqtt] Connected to broker (rc=0)
+
+============================================================
+[mqtt] Subscribed to iot/sensor/#INFO:     Application startup complete.
+
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62191 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+INFO:     127.0.0.1:44938 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45190 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     Started server process [156148]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[mqtt] Unexpected disconnect (rc=7), will auto-reconnect ...
+[mqtt] Connected to broker (rc=0)[main] Backend ready — http://0.0.0.0:8000
+
+============================================================
+INFO:     Application startup complete.
+[mqtt] Subscribed to iot/sensor/#
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+
+[main] Shutting down ...
+[mqtt] Disconnected
+[main] Goodbye.
+INFO:     Application shutdown complete.
+[mqtt] Connected to broker (rc=0)
+[mqtt] Subscribed to iot/sensor/#
+INFO:     Started server process [156338]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[mqtt] Connected to broker (rc=0)[main] Backend ready — http://0.0.0.0:8000
+
+[mqtt] Subscribed to iot/sensor/#============================================================
+
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46850 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52261 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+INFO:     Shutting down
+[ws] Client disconnected (0 active)
+INFO:     connection closed
+INFO:     Waiting for application shutdown.
+
+[main] Shutting down ...
+[mqtt] Disconnected
+[main] Goodbye.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [156338]
+INFO:     Started server process [156578]
+INFO:     Waiting for application startup.
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[main] Backend ready — http://0.0.0.0:8000[mqtt] Connected to broker (rc=0)
+
+============================================================
+[mqtt] Subscribed to iot/sensor/#
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45046 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61808 - "WebSocket /ws" [accepted]
+[ws] Client connected (1 active)
+INFO:     connection open
+INFO:     Shutting down
+[ws] Client disconnected (0 active)
+INFO:     connection closed
+INFO:     Waiting for application shutdown.
+
+[main] Shutting down ...
+[mqtt] Disconnected
+[main] Goodbye.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [156578]
+INFO:     Started server process [157001]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[mqtt] Connected to broker (rc=0)
+[main] Backend ready — http://0.0.0.0:8000
+============================================================
+[mqtt] Subscribed to iot/sensor/#
+INFO:     127.0.0.1:48422 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55433 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (1 active)
+INFO:     127.0.0.1:60922 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53001 - "GET /static/js/websocket.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60922 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53001 - "GET /static/js/charts.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60922 - "GET /static/js/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60922 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53001 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60922 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60922 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53001 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60922 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53001 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60922 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53001 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54891 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:53954 - "PATCH /api/alarms/273/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "PATCH /api/alarms/272/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "PATCH /api/alarms/271/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "PATCH /api/alarms/270/resolve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /static/index.html HTTP/1.1" 200 OK
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:62531 - "GET /static/js/charts.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55156 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61501 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:46740 - "GET /api/assets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48164 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /static/index.html HTTP/1.1" 200 OK
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:64290 - "GET /static/js/websocket.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64356 - "GET /static/css/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64290 - "GET /static/js/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /static/js/charts.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /api/assets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64356 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62099 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:48672 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "GET /static/index.html HTTP/1.1" 200 OK
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:55644 - "GET /static/css/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55247 - "GET /static/js/charts.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "GET /static/js/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55247 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55247 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55247 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55247 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61816 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:45982 - "GET /static/js/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47800 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54328 - "GET /static/index.html HTTP/1.1" 200 OK
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:54328 - "GET /static/css/style.css?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57029 - "GET /static/js/websocket.js?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54328 - "GET /static/js/charts.js?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57029 - "GET /static/js/app.js?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54328 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54328 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57029 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50200 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52082 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57029 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50200 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52082 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54328 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57029 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50200 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54002 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     Shutting down
+INFO:     connection closed
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [157001]
+INFO:     Started server process [161471]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+============================================================
+  IoT Demo Backend Starting
+============================================================
+[db_handler] Loaded 6 alarm rules from MySQL
+[db_handler] Loaded metadata for 6 sensors
+[mqtt] Connecting to localhost:1883 ...
+[mqtt] Connected to broker (rc=0)
+[main] Backend ready — http://0.0.0.0:8000
+============================================================
+[mqtt] Subscribed to iot/sensor/#
+INFO:     127.0.0.1:47810 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49699 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (1 active)
+INFO:     127.0.0.1:53206 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53206 - "GET /static/js/charts.js?v=2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54588 - "GET /static/js/app.js?v=2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54588 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56924 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:59494 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:59494 - "GET /static/js/charts.js?v=2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53192 - "GET /static/js/app.js?v=2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53192 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51804 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:59494 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:59494 - "GET /static/css/style.css?v=2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59494 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56742 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:64442 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:64442 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53192 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50568 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58984 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:54132 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:54132 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50568 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53192 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62316 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64442 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59494 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53143 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:52060 - "GET /static/index.html HTTP/1.1" 304 Not Modified
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:52060 - "GET /static/js/charts.js?v=2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52060 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58225 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52060 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52060 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58225 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52060 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58225 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52060 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58225 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51695 - "WebSocket /ws" [accepted]
+INFO:     connection open
+[ws] Client connected (2 active)
+INFO:     127.0.0.1:53636 - "GET /static/index.html HTTP/1.1" 200 OK
+INFO:     connection closed
+[ws] Client disconnected (1 active)
+INFO:     127.0.0.1:57551 - "GET /static/js/charts.js?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53636 - "GET /static/css/style.css?v=2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53636 - "GET /static/js/app.js?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53636 - "GET /api/assets/tree HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57551 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53636 - "GET /api/alarms?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53636 - "GET /api/sensors/machine_temp_01/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57551 - "GET /api/sensors/machine_temp_02/history?metric_type=temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53636 - "GET /api/sensors/env_temp_01/history?metric_type=env_temperature&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57551 - "GET /api/sensors/env_humid_01/history?metric_type=humidity&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53636 - "GET /api/sensors/prod_cnt_01/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57551 - "GET /api/sensors/prod_cnt_02/history?metric_type=prod_count&duration=1h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52252 - "WebSocket /ws" [accepted]
+INFO:     connection open
