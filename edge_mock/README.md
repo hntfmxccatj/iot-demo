@@ -91,7 +91,7 @@ edge_mock/
   "ts":          1719500000.123
 }
 ```
-> **时区说明**：`ts` 字段使用北京时间（UTC+8），由 `common.py::build_payload` 统一处理。后端写入 InfluxDB 时自动还原为 UTC 存储，API/WebSocket 返回时保持北京时间。
+> **时区说明**：`ts` 字段为 UTC Unix 时间戳（由 `common.py::build_payload` 的 `time.time()` 生成）。后端直接以 UTC 存入 InfluxDB，前端通过浏览器 `new Date()` 自动转换为本地时区显示。
 
 后端订阅 `iot/sensor/#`，根据 `metric_type` 分流到对应处理通道。
 
@@ -116,6 +116,13 @@ edge_mock/
 ---
 
 ## 运行方式
+
+### 一键启动（推荐）
+```bash
+cd /home/xingji/iot_demo
+./venv/bin/python start_demo.py
+```
+自动启动后端 + 全部 5 个模拟脚本，`Ctrl+C` 一次停止所有服务。日志输出到 `logs/` 目录。
 
 ### 本地运行（开发调试）
 

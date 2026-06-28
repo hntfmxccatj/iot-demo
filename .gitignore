@@ -7,13 +7,18 @@ venv/
 env/
 
 # === 3. 绝对不能上传的数据库真实数据文件夹 ===
-#（这些数据应该留在你和用户的本地，不能传到代码库里）
 mysql_workspace/
 influxdb_workspace/
 
-# === 4. 常见的系统和缓存垃圾文件 ===
+# === 4. 运行时产生的文件 ===
+mosquitto_workspace/
+logs/
+*.log
+
+# === 5. IDE / 编辑器配置文件 ===
 __pycache__/
 *.pyc
 .DS_Store
 .idea/
 .vscode/
+.codebuddy/
