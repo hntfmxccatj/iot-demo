@@ -2,7 +2,7 @@
 """
 edge_mock/mock_machine_temp_01.py
 传感器：machine_temp_01 | 指标：temperature | 单位：℃
-所属：车间A - 产线1 (line_01) - 机器1 (machine_01)
+所属要素：machine_01（机器1，1号产线，车间A）
 
 数据逻辑：
   - 正常范围：32 ~ 48℃，基准温度 38℃
@@ -22,7 +22,7 @@ from common import create_client, build_payload
 # ── 传感器元信息 ──────────────────────────────────────────────────────────────
 SENSOR_ID   = "machine_temp_01"
 METRIC_TYPE = "temperature"
-UNIT        = "℃"
+UNIT        = "C"
 TOPIC       = f"iot/sensor/{SENSOR_ID}"
 INTERVAL    = 1.0   # 发布间隔（秒）
 

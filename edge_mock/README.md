@@ -27,14 +27,14 @@ edge_mock/
 
 ## 传感器一览
 
-| 脚本 | sensor_id | metric_type | 单位 | 归属 | 发布频率 |
+| 脚本 | sensor_id | metric_type | 单位 | element_id（资产要素） | 发布频率 |
 |---|---|---|---|---|---|
-| `mock_machine_temp_01.py` | `machine_temp_01` | `temperature` | ℃ | 产线1 / 机器1 | 1 秒 |
-| `mock_machine_temp_02.py` | `machine_temp_02` | `temperature` | ℃ | 产线2 / 机器2 | 1 秒 |
-| `mock_env_th.py` | `env_temp_01` | `env_temperature` | ℃ | 车间A | 2 秒 |
-| `mock_env_th.py` | `env_humid_01` | `humidity` | % | 车间A | 2 秒 |
-| `mock_prod_counter_01.py` | `prod_cnt_01` | `prod_count` | pcs | 产线1 | 事件驱动 |
-| `mock_prod_counter_02.py` | `prod_cnt_02` | `prod_count` | pcs | 产线2 | 事件驱动 |
+| `mock_machine_temp_01.py` | `machine_temp_01` | `temperature` | ℃ | `machine_01`（机器1） | 1 秒 |
+| `mock_machine_temp_02.py` | `machine_temp_02` | `temperature` | ℃ | `machine_02`（机器2） | 1 秒 |
+| `mock_env_th.py` | `env_temp_01` | `env_temperature` | ℃ | `zone_env_A`（车间A环境区域） | 2 秒 |
+| `mock_env_th.py` | `env_humid_01` | `humidity` | % | `zone_env_A`（车间A环境区域） | 2 秒 |
+| `mock_prod_counter_01.py` | `prod_cnt_01` | `prod_count` | pcs | `line_01`（1号产线） | 事件驱动 |
+| `mock_prod_counter_02.py` | `prod_cnt_02` | `prod_count` | pcs | `line_02`（2号产线） | 事件驱动 |
 
 ---
 
@@ -141,5 +141,6 @@ docker compose up -d edge-mock
    ```bash
    python mock_xxx.py &
    ```
-4. **在 `deploy/02_seed_sensors.sql` 中插入对应传感器资产记录**
-5. **在 `AGENTS.md` 的传感器目录表中补充新传感器信息**
+4. **在 `deploy/02_seed_assets.sql` 中插入对应资产要素（如需要新设备/产线）**
+5. **在 `deploy/03_seed_sensors.sql` 中插入对应传感器资产记录**
+6. **在 `AGENTS.md` 的资产树和传感器目录表中补充新要素和传感器信息**

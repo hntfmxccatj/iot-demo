@@ -11,7 +11,8 @@ services:
     volumes:
       - mysql_data:/var/lib/mysql
       - ./deploy/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro          # 首次启动：建库建表
-      - ./deploy/02_seed_sensors.sql:/docker-entrypoint-initdb.d/02_seed_sensors.sql:ro  # 首次启动：写入传感器数据
+      - ./deploy/02_seed_assets.sql:/docker-entrypoint-initdb.d/02_seed_assets.sql:ro    # 首次启动：写入资产拓扑树
+      - ./deploy/03_seed_sensors.sql:/docker-entrypoint-initdb.d/03_seed_sensors.sql:ro  # 首次启动：写入传感器数据
 
   # 2. 新增的 InfluxDB 服务
   iot-influxdb:

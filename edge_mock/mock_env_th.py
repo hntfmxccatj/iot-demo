@@ -2,6 +2,7 @@
 """
 edge_mock/mock_env_th.py
 传感器组：车间A 环境温湿度
+所属要素：zone_env_A（车间A-环境区域）
   - env_temp_01  | 指标：env_temperature | 单位：℃
   - env_humid_01 | 指标：humidity        | 单位：%
 
@@ -81,7 +82,7 @@ def main():
             temp, humid = sim.tick()
 
             # 分别发布温度和湿度
-            client.publish(TOPIC_TEMP,  build_payload(SENSOR_TEMP,  "env_temperature", temp,  "℃"), qos=1)
+            client.publish(TOPIC_TEMP,  build_payload(SENSOR_TEMP,  "env_temperature", temp,  "C"), qos=1)
             client.publish(TOPIC_HUMID, build_payload(SENSOR_HUMID, "humidity",        humid, "%"), qos=1)
 
             temp_warn  = "⚠" if temp  > 32 or temp  < 15 else " "

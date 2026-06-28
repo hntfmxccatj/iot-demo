@@ -41,7 +41,8 @@ iot_demo/
 │
 ├── deploy/
 │   ├── 01_schema.sql           # MySQL schema auto-init (runs on first container start)
-│   └── 02_seed_sensors.sql     # Sensor seed data (inserts into sensors table)
+│   ├── 02_seed_assets.sql      # Asset topology tree seed data (WORKSHOP/LINE/DEVICE/ZONE)
+│   └── 03_seed_sensors.sql     # Sensor seed data (inserts into sensors table)
 │
 ├── mosquitto/config/
 │   └── mosquitto.conf            # Mosquitto config (listener 1883, allow_anonymous true)
@@ -76,7 +77,7 @@ iot_demo/
 | `iot-influxdb` | `influxdb-server` | `${INFLUXDB_PORT}:8086` | `./influxdb_workspace` |
 | `iot-mosquitto` | `mosquitto-server` | `${MOSQUITTO_PORT}:1883` | `./mosquitto_workspace/{data,log}` |
 
-MySQL auto-runs `deploy/01_schema.sql` then `deploy/02_seed_sensors.sql` (alphabetical order) on first initialization via `/docker-entrypoint-initdb.d/`.
+MySQL auto-runs `deploy/01_schema.sql` → `deploy/02_seed_assets.sql` → `deploy/03_seed_sensors.sql` (alphabetical order) on first initialization via `/docker-entrypoint-initdb.d/`.
 
 ---
 
@@ -107,6 +108,14 @@ MQTT_HOST=localhost   # Change to "mosquitto-server" when running inside Docker
 
 ## 6. MySQL Database: `iot_demo_db`
 
+### Table: `assets` — Industrial asset & location topology tree
+| Field | Type | Notes |
+|---|---|---|
+| element_id | VARCHAR(50) PK | Unique element ID, e.g. `ws_A`, `line_01`, `machine_01` |
+| element_name | VARCHAR(100) NOT NULL | Human-readable name, e.g. `车间A`, `1号产线`, `机器1` |
+| element_type | VARCHAR(20) NOT NULL | `WORKSHOP` / `ZONE` / `LINE` / `DEVICE` |
+| parent_element_id | VARCHAR(50) | Parent element ID for tree hierarchy, NULL for root |
+
 ### Table: `sensors` — Sensor asset registry
 | Field | Type | Notes |
 |---|---|---|
@@ -115,9 +124,7 @@ MQTT_HOST=localhost   # Change to "mosquitto-server" when running inside Docker
 | metric_type | VARCHAR(50) NOT NULL | e.g. `temperature`, `humidity`, `prod_count` |
 | unit | VARCHAR(20) NOT NULL | e.g. `℃`, `%`, `pcs` |
 | status | VARCHAR(20) DEFAULT 'online' | `online` / `offline` / `fault` |
-| line_id | VARCHAR(50) | Industrial line ID (e.g. `line_01`) |
-| device_id | VARCHAR(50) | Device/machine ID (e.g. `machine_01`) |
-| location | VARCHAR(100) | Physical install area |
+| element_id | VARCHAR(50) NOT NULL | FK to `assets.element_id` — replaces old `line_id`/`device_id`/`location` |
 
 ### Table: `alarm_rules` — Alarm threshold config
 | Field | Type | Notes |
@@ -126,7 +133,7 @@ MQTT_HOST=localhost   # Change to "mosquitto-server" when running inside Docker
 | sensor_id | VARCHAR(50) NOT NULL | FK to sensors |
 | operator | VARCHAR(2) NOT NULL | `>`, `<`, `>=`, `<=`, `=` |
 | threshold_value | FLOAT NOT NULL | Trigger threshold |
-| message_template | VARCHAR(255) NOT NULL | Supports `{value}`, `{line_id}`, `{device_id}` |
+| message_template | VARCHAR(255) NOT NULL | Supports `{sensor_name}`, `{element_name}`, `{value}` |
 
 ### Table: `alarm_logs` — Alarm event history
 | Field | Type | Notes |
@@ -159,16 +166,27 @@ The backend's `mqtt_handler.py` subscribes to `iot/sensor/#` and routes by `metr
 
 ---
 
-## 8. Sensor Catalog & Data Ranges
+## 8. Asset Tree & Sensor Catalog
 
-| sensor_id | metric_type | unit | line_id | device_id | Normal Range | Alarm Threshold |
-|---|---|---|---|---|---|---|
-| `machine_temp_01` | `temperature` | ℃ | `line_01` | `machine_01` | 32–48℃ | > 50℃ |
-| `machine_temp_02` | `temperature` | ℃ | `line_02` | `machine_02` | 36–52℃ | > 55℃ |
-| `env_temp_01` | `env_temperature` | ℃ | — | — | 19–25℃ | > 32℃ or < 15℃ |
-| `env_humid_01` | `humidity` | % | — | — | 47–63% | > 75% or < 35% |
-| `prod_cnt_01` | `prod_count` | pcs | `line_01` | `counter_01` | 90 pcs/min | — |
-| `prod_cnt_02` | `prod_count` | pcs | `line_02` | `counter_02` | 55 pcs/min | — |
+### Asset Topology Tree (`assets` table)
+| element_id | element_name | element_type | parent_element_id |
+|---|---|---|---|
+| `ws_A` | 车间A | WORKSHOP | — |
+| `zone_env_A` | 车间A-环境区域 | ZONE | `ws_A` |
+| `line_01` | 1号产线 | LINE | `ws_A` |
+| `line_02` | 2号产线 | LINE | `ws_A` |
+| `machine_01` | 机器1 | DEVICE | `line_01` |
+| `machine_02` | 机器2 | DEVICE | `line_02` |
+
+### Sensor Catalog (`sensors` table)
+| sensor_id | metric_type | unit | element_id | Normal Range | Alarm Threshold |
+|---|---|---|---|---|---|
+| `machine_temp_01` | `temperature` | ℃ | `machine_01` | 32–48℃ | > 50℃ |
+| `machine_temp_02` | `temperature` | ℃ | `machine_02` | 36–52℃ | > 55℃ |
+| `env_temp_01` | `env_temperature` | ℃ | `zone_env_A` | 19–25℃ | > 32℃ or < 15℃ |
+| `env_humid_01` | `humidity` | % | `zone_env_A` | 47–63% | > 75% or < 35% |
+| `prod_cnt_01` | `prod_count` | pcs | `line_01` | 90 pcs/min | — |
+| `prod_cnt_02` | `prod_count` | pcs | `line_02` | 55 pcs/min | — |
 
 ---
 

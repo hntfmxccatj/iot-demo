@@ -2,7 +2,7 @@
 """
 edge_mock/mock_prod_counter_02.py
 传感器：prod_cnt_02 | 指标：prod_count | 单位：pcs
-所属：车间A - 产线2 (line_02) - 计数器2 (counter_02)
+所属要素：line_02（2号产线，车间A）
 
 数据逻辑（差异化于产线1）：
   - 产线2（中速线/加工线）：名义产速 55 件/分钟 ≈ 0.92 件/秒

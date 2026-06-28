@@ -2,7 +2,7 @@
 """
 edge_mock/mock_machine_temp_02.py
 传感器：machine_temp_02 | 指标：temperature | 单位：℃
-所属：车间A - 产线2 (line_02) - 机器2 (machine_02)
+所属要素：machine_02（机器2，2号产线，车间A）
 
 数据逻辑（与机器1的差异化设计）：
   - 正常范围：36 ~ 52℃，基准温度 42℃（该机器负荷更高，运行温度更高）
@@ -24,7 +24,7 @@ from common import create_client, build_payload
 # ── 传感器元信息 ──────────────────────────────────────────────────────────────
 SENSOR_ID   = "machine_temp_02"
 METRIC_TYPE = "temperature"
-UNIT        = "℃"
+UNIT        = "C"
 TOPIC       = f"iot/sensor/{SENSOR_ID}"
 INTERVAL    = 1.0
 

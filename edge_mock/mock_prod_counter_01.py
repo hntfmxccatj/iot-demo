@@ -2,7 +2,7 @@
 """
 edge_mock/mock_prod_counter_01.py
 传感器：prod_cnt_01 | 指标：prod_count | 单位：pcs
-所属：车间A - 产线1 (line_01) - 计数器1 (counter_01)
+所属要素：line_01（1号产线，车间A）
 
 数据逻辑（触发式）：
   - 每件产品产出时触发一次发布（事件驱动，非固定频率）
