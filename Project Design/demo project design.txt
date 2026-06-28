@@ -1,0 +1,32 @@
+iot-demo/
+│
+├── .env                        # 全局环境配置文件（数据库账户、密码、MQTT配置）
+├── docker-compose.yml          # 多容器编排（只启动：Python后端、Mosquitto、MySQL、InfluxDB）
+│
+├── edge_mock/                  # 1. 边缘模拟端（多传感器分布式脚本）
+│   ├── Dockerfile
+│   ├── requirements.txt        # 依赖包（paho-mqtt）
+│   ├── mock_machine_temp 01.py    # 脚本A：每秒模拟机器1温度
+│   ├── mock_machine_temp 02.py    # 脚本B：每秒模拟机器2温度
+│   ├── mock_env_th.py          # 脚本C：每两秒模拟车间温和湿度
+│   ├── mock_prod_counter 01.py         # 脚本D：触发式模拟流水线1计数
+│   └── mock_prod_counter 02.py    # 脚本E：触发式模拟流水线2计数
+│
+├── backend/                    # 2. Python全栈后端容器（FastAPI）
+│   ├── Dockerfile
+│   ├── requirements.txt        # 依赖包（fastapi, uvicorn, paho-mqtt, influxdb-client, pymysql）
+│   │
+│   ├── main.py                 # 【入口】启动 FastAPI 服务，初始化 MQTT 监听
+│   ├── config.py               # 配置中心（读取 .env 环境变量）
+│   │
+│   ├── services/
+│   │   ├── mqtt_handler.py     # 核心：统一接收 MQTT 报文，按 metric_type 标签分流
+│   │   └── db_handler.py       # 核心：高频时序入 InfluxDB，异常报警入 MySQL
+│   │
+│   └── static/                 # 【前端存放地】无需 Nginx，Python 直接托管前端静态文件
+│       ├── index.html          # 前端大屏幕主页面
+│       ├── css/
+│       └── js/                 # 包含 Vue/Vanilla JS 逻辑及 ECharts 渲染代码
+│
+└── deploy/                     # 3. 数据库初始化目录
+    └── init.sql                # MySQL 基础资产表、统一报警日志表

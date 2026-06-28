@@ -1,0 +1,39 @@
+Database name: iot_demo_db
+
+【表格1：工业资产与位置拓扑表 (assets)】
+- 用途：构建工厂的物理空间与工业资产的树状层级拓扑（如：车间 -> 区域/产线 -> 设备）。用“要素”代替抽象的“节点”概念，将空间与设备统一管理。
+- 字段：
+  • element_id (VARCHAR(50), PK, 要素唯一标识，如 'ws_A', 'line_01', 'machine_01')
+  • element_name (VARCHAR(100), NOT NULL, 要素名称，如 '车间A', '1号产线', '机器1', '车间A-环境区域')
+  • element_type (VARCHAR(20), NOT NULL, 要素类型，枚举值: WORKSHOP[车间]/ZONE[环境区域]/LINE[流水线]/DEVICE[设备])
+  • parent_element_id (VARCHAR(50), 上级要素ID，用于构建树状层级，顶层车间则为 NULL)
+
+【表格2：传感器资产表 (sensors)】
+- 用途：大屏初始化加载传感器列表及基础状态展示，作为最小监控单元。
+- 业务升级说明：取消原有的 line_id, device_id, location 字段，统一改为关联 element_id（所属资产要素）。机器传感器直接关联设备要素，环境传感器直接关联环境区域或车间要素。
+- 字段：
+  • sensor_id (VARCHAR(50), PK, 传感器唯一标识)
+  • sensor_name (VARCHAR(100), NOT NULL, 传感器名称)
+  • metric_type (VARCHAR(50), NOT NULL, 监控指标类型，如 'temperature'/'humidity'/'prod_count')
+  • unit (VARCHAR(20), NOT NULL, 物理单位，如 '℃'/'%'/'pcs')
+  • status (VARCHAR(20), DEFAULT 'online', 传感器状态: online/offline/fault)
+  • element_id (VARCHAR(50), NOT NULL, 归属资产要素ID，替代原有的产线/设备/文本位置绑定)
+
+【表格3：报警规则配置表 (alarm_rules)】
+- 用途：定义各传感器的报警触发条件，供后端检测逻辑读取阈值。
+- 字段：
+  • id (INT, PK/AUTO_INCREMENT, 规则唯一ID)
+  • sensor_id (VARCHAR(50), NOT NULL, 关联传感器ID)
+  • operator (VARCHAR(2), NOT NULL, 比较运算符: > / < / >= / <= / =)
+  • threshold_value (FLOAT, NOT NULL, 报警触发阈值)
+  • message_template (VARCHAR(255), NOT NULL, 报警消息模板，支持{sensor_name}/{element_name}/{value}占位符)
+
+【表格4：异常报警日志表 (alarm_logs)】
+- 用途：记录超阈值报警事件供历史查询与追溯。
+- 字段：
+  • id (INT, PK/AUTO_INCREMENT, 自增ID)
+  • sensor_id (VARCHAR(50), NOT NULL, 关联传感器ID)
+  • alarm_value (FLOAT, NOT NULL, 触发报警的物理数值)
+  • message (VARCHAR(255), 报警文本描述)
+  • is_resolved (TINYINT(1), DEFAULT 0, 解决状态: 0-未解决/1-已解决)
+  • created_at (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP, 报警时间)

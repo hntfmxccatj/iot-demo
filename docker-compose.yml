@@ -9,8 +9,9 @@ services:
     ports:
       - "${MYSQL_PORT}:3306"
     volumes:
-      - ./mysql_workspace/data:/var/lib/mysql
-      - ./deploy/init.sql:/docker-entrypoint-initdb.d/init.sql:ro  # 首次初始化时自动执行
+      - mysql_data:/var/lib/mysql
+      - ./deploy/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro          # 首次启动：建库建表
+      - ./deploy/02_seed_sensors.sql:/docker-entrypoint-initdb.d/02_seed_sensors.sql:ro  # 首次启动：写入传感器数据
 
   # 2. 新增的 InfluxDB 服务
   iot-influxdb:
@@ -30,3 +31,15 @@ services:
     volumes:
       # 数据将自动持久化到当前目录下的 influxdb_workspace 文件夹中
       - ./influxdb_workspace:/var/lib/influxdb2
+
+  # 3. Mosquitto MQTT Broker
+  iot-mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: mosquitto-server
+    restart: always
+    ports:
+      - "${MOSQUITTO_PORT}:1883"
+    volumes:
+      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto_workspace/data:/mosquitto/data
+      - ./mosquitto_workspace/log:/mosquitto/log
