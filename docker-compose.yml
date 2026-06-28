@@ -1,0 +1,32 @@
+services:
+  # 1. 你的 MySQL 服务（保持不变）
+  iot-mysql:
+    image: mysql:8.0
+    container_name: mysql-server
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    ports:
+      - "${MYSQL_PORT}:3306"
+    volumes:
+      - ./mysql_workspace/data:/var/lib/mysql
+      - ./deploy/init.sql:/docker-entrypoint-initdb.d/init.sql:ro  # 首次初始化时自动执行
+
+  # 2. 新增的 InfluxDB 服务
+  iot-influxdb:
+    image: influxdb:2.7
+    container_name: influxdb-server
+    restart: always
+    environment:
+      # 🌟 告诉 InfluxDB 启动时自动完成初始化设置，省去手动去网页点初始化的麻烦
+      - DOCKER_INFLUXDB_INIT_MODE=setup
+      - DOCKER_INFLUXDB_INIT_USERNAME=admin
+      - DOCKER_INFLUXDB_INIT_PASSWORD=${MYSQL_ROOT_PASSWORD} # 默认使用和MySQL相同的密码，方便记忆
+      - DOCKER_INFLUXDB_INIT_ORG=${INFLUXDB_ORG}
+      - DOCKER_INFLUXDB_INIT_BUCKET=${INFLUXDB_BUCKET}
+      - DOCKER_INFLUXDB_INIT_ADMIN_TOKEN=${INFLUXDB_TOKEN}
+    ports:
+      - "${INFLUXDB_PORT}:8086"
+    volumes:
+      # 数据将自动持久化到当前目录下的 influxdb_workspace 文件夹中
+      - ./influxdb_workspace:/var/lib/influxdb2
